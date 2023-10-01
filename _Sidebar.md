@@ -9,6 +9,9 @@
 
 > ### Client
 > [Client Class](https://github.com/polish-penguin-dev/Singularity/wiki/Client-Class)<br>
+> [Client.on()](https://github.com/polish-penguin-dev/Singularity/wiki/Client.on())<br>
+> [Client.login()](https://github.com/polish-penguin-dev/Singularity/wiki/Client.login())<br>
+
 > [Client.status()](https://github.com/polish-penguin-dev/Singularity/wiki/Client.status())<br>
 > [Client.send()](https://github.com/polish-penguin-dev/Singularity/wiki/Client.send())<br>
 > [Client.reply()](https://github.com/polish-penguin-dev/Singularity/wiki/Client.reply())<br>
