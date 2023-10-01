@@ -18,5 +18,5 @@ client.login();
 ```
 
 You will need to replace your token with the token you can find in the portal.<br>
-To get your intents, use an [intents calculator](https://ziad87.net/intents/). **Most people can use 33281 (GUILDS, GUILD_MESSAGES, MESSAGE_CONTENT)*<br>
+To get your intents, use an [intents calculator](https://ziad87.net/intents/). **Most people can use 33281 (GUILDS, GUILD_MESSAGES, MESSAGE_CONTENT)**<br>
 Run the code! If everything worked correctly, when you say ping, the bot should respond with pong.
