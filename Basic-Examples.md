@@ -5,7 +5,7 @@ Here are some basic examples of using Singularity. If you are coming from Discor
 ### Changing the bot's status
 
 ```js
-const Client = require("Singularity");
+const Client = require("singularity-discord");
 const client = new Client({ token: "TOKEN", intents: 33281 });
 
 client.on("READY", async (e) => {
@@ -21,7 +21,7 @@ client.login();
 ### React to a message
 
 ```js
-const Client = require("Singularity");
+const Client = require("singularity-discord");
 const client = new Client({ token: "TOKEN", intents: 33281 });
 
 client.on("MESSAGE_CREATE", async (msg) => {
@@ -36,6 +36,7 @@ client.login();
 ### !Purge command
 
 ```js
+const Client = require("singularity-discord");
 const client = new Client({ token: "TOKEN", intents: 33281 });
 
 client.on("MESSAGE_CREATE", async (msg) => {
