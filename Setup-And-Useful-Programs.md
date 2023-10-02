@@ -10,7 +10,7 @@ const client = new Client({ token: "INSERT TOKEN HERE", intents: 0 });
 
 client.on("MESSAGE_CREATE", async (msg) => {
     if (msg.content === "ping") {
-      client.send(msg.channel_id, "pong!");
+      client.messages.send(msg.channel_id, "pong!");
     }
 });
 
