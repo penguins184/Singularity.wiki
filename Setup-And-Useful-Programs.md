@@ -5,7 +5,7 @@ Go to the [Discord Developer Portal](https://discord.dev) and create a bot. Make
 In your index.js, write this:
 
 ```js
-const Client = require("Singularity");
+const Client = require("singularity-discord");
 const client = new Client({ token: "INSERT TOKEN HERE", intents: 0 });
 
 client.on("MESSAGE_CREATE", async (msg) => {
