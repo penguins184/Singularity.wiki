@@ -51,3 +51,24 @@ client.on("MESSAGE_CREATE", async (msg) => {
 
 client.login();
 ```
+
+### Get Server Avatar
+
+```js
+
+const client = new Client({ token: "TOKEN", intents: 33281 });
+
+client.on("MESSAGE_CREATE", async (msg) => {
+    if (msg.content === "avatar") {
+      const info = await client.fetch.guild(msg.guild_id);
+
+      client.messages.send(msg.channel_id, [{
+        title: "Server Avatar",
+        color: Colors.Blurple,
+        image: { url: `https://cdn.discordapp.com/icons/${info.id}/${info.icon}.webp` }
+      }]);
+    }
+});
+
+client.login();
+```
